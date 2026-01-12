@@ -1,0 +1,56 @@
+<!DOCTYPE>
+<html>
+	<head>
+	</head>
+	
+	<body>
+		<h1>Set add() Method</h1>
+		<p>adds to a set</p>
+		<b>Code:</b>
+		<code>
+			let mySet = new Set();<br>
+			let i = 0;<br>
+			<br>
+			function addToSet()	{<br>
+				&emsp;let setString = "[ ";<br>
+				&emsp;mySet.add(i);<br>
+				&emsp;i += 1;<br>
+				&emsp;mySet.forEach((item) => {<br>
+					&emsp;&emsp;if([...mySet].indexOf(item) == mySet.size-1) {<br>
+						&emsp;&emsp;&emsp;setString += item + " ]";<br>
+					&emsp;&emsp;} else {<br>
+						&emsp;&emsp;&emsp;setString += item + ", ";<br>
+					&emsp;&emsp;}<br>
+				&emsp;})<br>
+				&emsp;document.getElementById("output1").innerHTML = "Set: " + setString;<br>
+				&emsp;console.log(mySet);<br>
+			}
+		</code>
+		<br><br>
+		<b>Render:</b>
+		<br>
+		<div id="output1">Set: </div>
+		<button onclick="addToSet()">Add</button>
+		
+		
+	</body>
+	<script>
+		let mySet = new Set();
+		let i = 0;
+		
+		function addToSet()	{
+			let setString = "[ ";
+			mySet.add(i);
+			i += 1;
+			mySet.forEach((item) => {
+				if([...mySet].indexOf(item) == mySet.size-1) {
+					setString += item + " ]";
+				} else {
+					setString += item + ", ";
+				}
+			})
+			document.getElementById("output1").innerHTML = "Set: " + setString;
+			console.log(mySet);
+		}
+	</script>
+</html>

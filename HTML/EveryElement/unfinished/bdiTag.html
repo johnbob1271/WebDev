@@ -1,0 +1,41 @@
+<!DOCTYPE>
+<html>
+	<head>
+	</head>
+	
+	<body>
+		<h1>bdi Tag</h1>
+		<p>The bdi tag isolates bidirectional text.</p>
+		
+		<ul>
+			<b>Description</b>
+			<br>
+			<li><b>Isolates text that may be in a different direction than the surrounding text.</b></li>
+			<br>
+			<ol>
+				<li>
+					This isolates the arabic text to prevent misdirected text.
+					<br><br>
+					<b>Code:</b>
+					<br>
+					<code>
+						&lt;ul&gt;<br>
+							&emsp;&lt;li&gt;User &lt;bdi&gt;إيان&lt;/bdi&gt;: 90 points&lt;/li&gt;<br>
+							&emsp;&lt;li&gt;User إيان: 90 points&lt;/li&gt;<br>
+						&lt;/ul&gt;
+					</code>
+					<br><br>
+					<b>Render:</b>
+					<br>
+					<ul>
+						<li>User <bdi>إيان</bdi>: 90 points</li>
+						<li>User إيان: 90 points</li>
+					</ul>
+					If the bidirectional text is not isolated then it may lead to errors and mistakes of where the text should be. Removing the bdi tags automatically swaps the direction of surrounding
+					text.
+				</li>
+			<ol>
+		</ul>
+		<a href="home.html"><h1>HOME</h1></a>
+	</body>
+</html>

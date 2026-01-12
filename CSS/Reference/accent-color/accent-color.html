@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<link rel="stylesheet" href="styles.css">
+	</head>
+	
+	<body>
+		<h1>accent-color Property</h1>
+		<p>
+			This property is used to change the accent color of user interface controls such as the input types checkbox, radio, and range, as well as the progress element.
+			Not every control uses the accent color in every state.
+		</p>
+		<div id="exampleList">
+			<div class="exampleItem">
+				<h2	class="exampleHeading">Example #1</h2>
+				<p>Displays red accent color once the checkbox is clicked.</p>
+				<b>CSS:</b>
+				<code>
+					input[type=checkbox] {<br>
+						&emsp;accent-color: red;<br>
+					}
+				</code>
+				<b>Render:</b>
+				<input type="checkbox">
+			</div>
+			<div class="exampleItem">
+				<h2	class="exampleHeading">Example #2</h2>
+				<p>Displays blue accent color once the radio button is clicked.</p>
+				<b>CSS:</b>
+					<code>
+						input[type=radio] {<br>
+							&emsp;accent-color: blue;<br>
+						}
+					</code>
+				<b>Render:</b>
+				<input type="radio" checked=false>
+			</div>
+			<div class="exampleItem">
+				<h2	class="exampleHeading">Example #3</h2>
+				<p>Displays green accent color for the current range.</p>
+				<b>CSS:</b>
+				<code>
+					input[type=range] {<br>
+						&emsp;accent-color: green;<br>
+					}
+				</code>
+				<b>Render:</b>
+				<input type="range" value="0">
+			</div>
+			<div class="exampleItem">
+				<h2	class="exampleHeading">Example #4</h2>
+				<p>Displays yellow accent color for the current progress.</p>
+				<b>Code:</b>
+				<code>
+					input[type=progress] {<br>
+						&emsp;accent-color: yellow;<br>
+					}
+				</code>
+				<b>Render:</b>
+				<label for="file">Downloading progress:</label>
+				<progress id="file" value="32" max="100"> 32% </progress>
+			</div>
+		</div>
+		<a href="../home.html"><h1>HOME</h1></a>
+	</body>
+</html>

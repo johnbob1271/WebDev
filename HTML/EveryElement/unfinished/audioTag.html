@@ -1,0 +1,133 @@
+<!DOCTYPE>
+<html>
+	<head>
+	</head>
+	
+	<body>
+		<h1>audio Tag</h1>
+		<p>This tag is used to embed sound content in a document. The supported file formats are MP3, WAV, and OGG.</p>
+		
+		<ul>
+			<h4>Attribute : Value : Description</h4>
+			<li>autoplay : boolean autoplay : Specifies that the audio will start playing as soon as it is ready</li>
+			<br>
+			<ol>
+				<li>
+					<b>Value: <i>boolean</i></b>
+					<br>
+					The embedded audio immediately starts playing if set to true(default).
+					<br><br>
+					<b>Code:</b>
+					<br>
+					&lt;audio controls autoplay muted&gt;<br>
+						&emsp;&lt;source src="generator.wav" type="audio/wav"&gt;<br>
+						&emsp;Audio not supported<br>
+					&lt;/audio&gt;
+					<br><br>
+					<b>Render:</b>
+					<br>
+					<audio controls autoplay muted>
+						<source src="generator.wav" type="audio/wav">
+						Audio not supported
+					</audio>
+					<br><br>
+					Firefox and chromium browsers do not support autoplay unless it is muted autoplay. Also the text between the audio tags only show in browsers where
+					the embedded audio is not supported.
+				</li>
+			</ol>
+			<br>
+			<li>controls : boolean controls : Specifies that audio controls should be displayed (such as a play/pause button etc)</li>
+			<br>
+			<ol>
+				<li>
+					<b>Value: <i>boolean</i></b>
+					<br>
+					Audio controls are displayed for the specified audio file.
+					<br><br>
+					<b>Code:</b>
+					<br>
+					&lt;audio controls&gt;<br>
+						&emsp;&lt;source src="dink.wav" type="audio/wav"&gt;<br>
+						&emsp;Audio not supported<br>
+					&lt;/audio&gt;
+					<br><br>
+					<b>Render:</b>
+					<br>
+					<audio controls>
+						<source src="dink.wav" type="audio/wav">
+						Audio not supported
+					</audio>
+				</li>
+			</ol>
+			<br>
+			<li>loop : boolean loop : Specifies that the audio will start over again, every time it is finished</li>
+			<br>
+			<ol>
+				<li>
+					<b>Value: <i>boolean</i></b>
+					<br>
+					A short audio clip of a bottle dink is looped.
+					<br><br>
+					<b>Code:</b>
+					<br>
+					&lt;audio controls&gt;<br>
+						&emsp;&lt;source src="bottle.wav" type="audio/wav"&gt;<br>
+						&emsp;Audio not supported<br>
+					&lt;/audio&gt;
+					<br><br>
+					<b>Render:</b>
+					<br>
+					<audio controls loop>
+						<source src="bottle.wav" type="audio/wav">
+						Audio not supported
+					</audio>
+				</li>
+			</ol>
+			<br>
+			<li>muted : boolean muted : Specifies that the audio output should be muted</li>
+			<br>
+			<ol>
+				<li>
+					<b>Value: <i>boolean</i></b>
+					<br>
+					Shown in previous examples.
+				</li>
+			</ol>
+			<br>
+			<li>preload : auto, metadata, none : Specifies if and how the author thinks the audio should be loaded when the page loads. In some cases this attribute is ignored,
+				for example, when autoplay is true.</li>
+			<br>
+			<ol>
+				<li>
+					<b>Value: <i>auto</i></b>
+					<br>
+					Specifies to the browser that the entire audio file should be loaded when the page loads.
+				</li>
+				<br>
+				<li>
+					<b>Value: <i>metadata</i></b>
+					<br>
+					Specifies to the browser that the browser should only load metadata when the page loads.
+				</li>
+				<br>
+				<li>
+					<b>Value: <i>none</i></b>
+					<br>
+					Specifies to the browser that the audio should not be loaded when the page loads.
+				</li>
+				<br>
+				These did not show any difference, therefore, the examples were left out.
+			</ol>
+			<br>
+			<li>src : URL : Specifies the URL of the audio file</li>
+			<br>
+			<ol>
+				<li>
+					<b>Value: <i>URL/filepath</i></b>
+					<br>
+					Shown in previous examples.
+				</li>
+			</ol>
+		</ul>
+	</body>
+</html>

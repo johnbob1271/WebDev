@@ -1,0 +1,25 @@
+<!DOCTYPE>
+<html>
+	<head>
+		<link rel="stylesheet" href="styles.css">
+	</head>
+	
+	<body>
+		<h1>Page Generator</h1>
+		<form id="form1">
+			<label for="pageTitle">Page Title:</label>
+			<textarea id="pageTitle" placeholder="Enter the page title here..." name="pageTitle"></textarea>
+			<br>
+			<label for="pageDescription">Page Description:</label>
+			<textarea id="pageDescription" placeholder="Enter the page description here..." name="pageDescription"></textarea>
+			<br>
+			<label for="numberOfAttributes">Number of attributes:</label>
+			<p id="attributes">0</p>
+			<input id="numberOfAttributes" type="range" name="numberOfAttributes" min="0" max="20">
+		</form>
+		<button onclick="testing()">Submit</button>
+		<p id="output"></p>
+		
+		<script src="scripts.js"></script>
+	</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE>
+
+<html>
+	<head>
+	
+	</head>
+	
+	<body>
+		<h1>area Tag</h1>
+		<p>
+			The area tag defines an area inside an image map (a clickable image). Area elements are always nested inside a map tag.
+		</p>
+		<ul>
+			<h4>Attribute  /  Value  /  Description</h4>
+			<li>alt : text : Specifies an alternate text for the area. Required if the href attribute is present</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>text</i></b><br>
+						This specifies the alternate text "cow" if the image cannot be displayed, with a rectangular area in the top left quadrant of the image.
+						This attribute is required if the href attribute is present.
+						<br><br>
+						<b>Code:</b>
+						<br>
+						&lt;img src="cow.jpg" usemap="#cow" width="200", height="200"&gt;<br>
+						&lt;map name="cow"&gt;<br>
+							&emsp;&lt;area shape="rect" coords="0, 0, 100, 100" href="" alt="cow"&gt;<br>
+						&lt;/map&gt;<br>
+						<br>
+						<b>Render:</b>
+						<br>
+						<img src="cow.jpg" usemap="#cow" width="200", height="200">
+						<map name="cow">
+							<area shape="rect" coords="0, 0, 100, 100" href="" alt="cow">
+						</map>
+					</li>
+				</ol>
+				<br>
+			<li id="coords">coords : coordinates : Specifies the coordinates of the area. Used together with the shape attribute to specify size, shape, and placement. Top left is (0, 0)</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>rectangle coordinates</i></b><br>
+						This specifies coordinates for a rectangular area with the top-left corner at (35, 55), or at the top left corner of the rectangle in the image, and the bottom-right
+						corner at (165, 140), or at the bottom right corner of the rectangle in the image.
+						<br><br>
+						<b>Code:</b>
+						<br>
+						&lt;img src="https://i.etsystatic.com/34041246/r/il/d40a60/5805041959/il_fullxfull.5805041959_k3qf.jpg" usemap="#rectangle" width="200px" height="200px"&gt;<br>
+						&lt;map name="rectangle"&gt;<br>
+							&emsp;&lt;area shape="rect" coords="35, 55, 165, 140" href="" alt="rectangle"&gt;<br>
+						&lt;/map&gt;
+						<br><br>
+						<b>Render:</b>
+						<br>
+						<img src="https://i.etsystatic.com/34041246/r/il/d40a60/5805041959/il_fullxfull.5805041959_k3qf.jpg" usemap="#rectangle" width="200px" height="200px">
+						<map name="rectangle">
+							<area shape="rect" coords="35, 55, 165, 140" href="" alt="rectangle">
+						</map>
+					</li>
+					<br>
+					<li>
+						<b>Value: <i>circle coordinates</i></b><br>
+						This specifies coordinates for a circle area with the center at (100, 100) and a radius of 85 which would be the area that the circle in that image makes up.
+						<br><br>
+						<b>Code:</b>
+						<br>
+						&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Circle_-_black_simple.svg/2048px-Circle_-_black_simple.svg.png" usemap="#circle" width="200px" height="200px"&gt;<br>
+						&lt;map name="circle"&gt;<br>
+							&emsp;&lt;area shape="circle" coords="100, 100, 85" href="" alt="circle"&gt;<br>
+						&lt;/map&gt;
+						<br><br>
+						<b>Render:</b>
+						<br>
+						<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Circle_-_black_simple.svg/2048px-Circle_-_black_simple.svg.png" usemap="#circle" width="200px" height="200px">
+						<map name="circle">
+							<area shape="circle" coords="100, 100, 85" href="" alt="circle">
+						</map>
+					</li>
+					<br>
+					<li>
+						<b>Value: <i>poly coordinates</i></b><br>
+						This specifies coordinates for each point of a star polygon.
+						<br><br>
+						<b>Code:</b>
+						<br>
+						&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Star%2A.svg/1200px-Star%2A.svg.png" usemap="#star" width="200px" height="200px"&gt;<br>
+						&lt;map name="star"&gt;<br>
+							&emsp;&lt;area shape="poly" coords="100, 0, 120, 72, 200, 72, 135, 120, 160, 200, 100, 150, 40, 200, 65, 120, 0, 72, 80, 72, 100, 0" href="" alt="star"&gt;<br>
+						&lt;/map&gt;
+						<br><br>
+						<b>Render:</b>
+						<br>
+						<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Star%2A.svg/1200px-Star%2A.svg.png" usemap="#star" width="200px" height="200px">
+						<map name="star">
+							<area shape="poly" coords="100, 0, 120, 72, 200, 72, 135, 120, 160, 200, 100, 150, 40, 200, 65, 120, 0, 72, 80, 72, 100, 0" href="" alt="star">
+						</map>
+					</li>
+				</ol>
+				<br>
+			<li>download : filename : Specifies that the target will be downloaded when a user clicks on the hyperlink</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>filename</i></b><br>
+						This specifies a cow image to be downloaded when the polygon area on the star image is clicked.
+						<br><br>
+						<b>Code:</b>
+						<br>
+						&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Star%2A.svg/1200px-Star%2A.svg.png" usemap="#cowstar" width="200px" height="200px"&gt;<br>
+						&lt;map name="cowstar" download&gt;<br>
+							&emsp;&lt;area shape="poly" coords="100, 0, 120, 72, 200, 72, 135, 120, 160, 200, 100, 150, 40, 200, 65, 120, 0, 72, 80, 72, 100, 0" href="cow.jpg" alt="star"&gt;<br>
+						&lt;/map&gt;
+						<br><br>
+						<b>Render:</b>
+						<br>
+						<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Star%2A.svg/1200px-Star%2A.svg.png" usemap="#cowstar" width="200px" height="200px">
+						<map name="cowstar">
+							<area shape="poly" coords="100, 0, 120, 72, 200, 72, 135, 120, 160, 200, 100, 150, 40, 200, 65, 120, 0, 72, 80, 72, 100, 0" href="cow.jpg" alt="star" download>
+						</map>
+						Chrome 65+ and Firefox only allow for same-origin downloads and therefore since this page is on the local machine, other links on the internet will not be downloaded.
+						This link only shows the image in the browser and does not download since the image is already on the local machine.
+						By accessing this from another machine, this download would work perfectly fine.
+					</li>
+				</ol>
+				<br>
+			<li>href : URL : Specifies the hyperlink target for the area</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>URL</i></b><br>
+						This simply directs the user to the href when the area is clicked. Attribute works exactly the same as the href attribute for the <a href="aTag.html">a</a> tag.
+						<br><br>
+						<b>Code:</b>
+						<br>
+						&lt;img src="https://images.ctfassets.net/hrltx12pl8hq/28ECAQiPJZ78hxatLTa7Ts/2f695d869736ae3b0de3e56ceaca3958/free-nature-images.jpg?fit=fill&w=1200&h=630" usemap="#tree"<br>
+							&emsp;width="200px" height="200px"&gt;<br>
+						&lt;map name="tree"&gt;<br>
+							&emsp;&lt;area shape="rectangle" coords="0, 0, 200, 200" href="https://www.w3schools.com/TAGS/att_area_href.asp" alt="tree"&gt;<br>
+						&lt;/map&gt;<br>
+						<br><br>
+						<b>Render:</b>
+						<br>
+						<img src="https://images.ctfassets.net/hrltx12pl8hq/28ECAQiPJZ78hxatLTa7Ts/2f695d869736ae3b0de3e56ceaca3958/free-nature-images.jpg?fit=fill&w=1200&h=630" usemap="#tree"
+							width="200px" height="200px">
+						<map name="tree">
+							<area shape="rectangle" coords="0, 0, 200, 200" href="https://www.w3schools.com/TAGS/att_area_href.asp" alt="tree">
+						</map>
+					</li>
+				</ol>
+				<br>
+			<li>hreflang : language_code : Specifies the language of the target URL</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>language_code</i></b><br>
+						This is the exact same as the <a href="aTag.html">a</a> tag <a href="attributes.html">hreflang</a> attribute.
+					</li>
+				</ol>
+				<br>
+			<li>media : media query : Specifies what media/device the target URL is optimized for</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>media query</i></b><br>
+						This is the exact same as the <a href="aTag.html">a</a> tag <a href="attributes.html">media</a> attribute.
+					</li>
+				</ol>
+				<br>
+			<li>referrerpolicy : no-referrer, no-referrer-when-downgrade, origin, origin-when-cross-origin, same-origin, strict-origin-when-cross-origin, unsafe-url :
+				Specifies which referrer information to send with the link</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>referrerpolicy value</i></b><br>
+						This is the exact same as the <a href="aTag.html">a</a> tag <a href="attributes.html">referrerpolicy</a> attribute.
+					</li>
+				</ol>
+				<br>
+			<li>rel : alternate, author, bookmark, help, license, next, nofollow, noreferrer, prefetch, prev, search, tag :
+				Specifies the relationship between the current document and the target URL</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>rel value</i></b><br>
+						This is the exact same as the <a href="aTag.html">a</a> tag <a href="attributes.html">rel</a> attribute.
+					</li>
+				</ol>
+				<br>
+			<li>shape : default, rect, circle, poly : Specifies the shape of the area</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>default</i></b><br>
+						This specifies the area to cover the entire region, in this case the entire image.
+						<br><br>
+						<b>Code:</b>
+						&lt;img src="https://cdn.pixabay.com/photo/2016/11/21/06/53/beautiful-natural-image-1844362_1280.jpg" usemap="#def" width="200px" height="200px"&gt;<br>
+						&lt;map name="def"&gt;<br>
+							&emsp;&lt;area shape="default" href="" alt="nature"&gt;<br>
+						&lt;/map&gt;
+						<br><br>
+						<b>Render:</b>
+						<br>
+						<img src="https://cdn.pixabay.com/photo/2016/11/21/06/53/beautiful-natural-image-1844362_1280.jpg" usemap="#def" width="200px" height="200px">
+						<map name="def">
+							<area shape="default" href="" alt="nature">
+						</map>
+						Examples for the other values are shown in the <a href="#coords">coords</a> attribute section.
+					</li>
+				</ol>
+				<br>
+			<li>target : _blank, _parent, _self, _top,framename : Specifies where to open the target URL</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>target value</i></b><br>
+						This is the exact same as the <a href="aTag.html">a</a> tag <a href="attributes.html">target</a> attribute.
+					</li>
+				</ol>
+				<br>
+			<li>type : media_type : Specifies the media type of the target URL</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>media_type</i></b><br>
+						This is the exact same as the <a href="aTag.html">a</a> tag <a href="attributes.html">type</a> attribute.
+					</li>
+				</ol>
+				<br>
+		</ul>
+
+		
+		<a href="./home.html"><h1>HOME PAGE</h1></a>
+	
+	</body>
+
+</html>

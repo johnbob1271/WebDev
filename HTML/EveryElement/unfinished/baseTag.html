@@ -1,0 +1,46 @@
+<!DOCTYPE>
+<html>
+	<head>
+		<base href="https://www.w3schools.com/" target="_blank">
+	</head>
+	
+	<body>
+		<h1>base Tag</h1>
+		<p>The base tag specifies the base url and/or target for all relative links in the document.</p>
+		
+		<ul>
+			<b>Attribute : Value : Description</b>
+			<br>
+			<li><b>href : URL : Specifies the base URL for all relative URLs in the page</b></li>
+			<br>
+			<ol>
+				
+				<li>
+					<b>Value: <i>URL</i></b>
+					<br>
+					This specifies the base URL www.w3schoolds.com for the current page.
+					<br><br>
+					<b>Code:</b>
+					<br>
+					<i>The base tag must be placed within the head tags in an HTML document.</i>
+					<br>
+					<code>
+						&lt;base href="https://www.w3schools.com/" target="_blank"&gt;<br>
+						&lt;a href="home.html" target="_self"&gt;&lt;h1&gt;HOME&lt;/h1&gt;&lt;/a&gt;<br>
+						&lt;a href="file:///D:/Work/Practice/WebDev/HTML/EveryElement/unfinished/home.html" target="_self"&gt;&lt;h1&gt;HOME&lt;/h1&gt;&lt;/a&gt;
+					</code>
+					<br><br>
+					<b>Render:</b>
+					<br>
+					<i>The render only shows the anchor tag as the base tag is already in the header of this page.</i>
+					<br>
+					<a href="home.html"><h1>HOME</h1></a>
+					<a href="file:///D:/Work/Practice/WebDev/HTML/EveryElement/unfinished/home.html" target="_self"><h1>HOME</h1></a>
+					The first anchor tag contains a relative path and therefore directs the user to "https://w3schools.com/home.html", while the second link is an absolute path<br>
+					and leads directly to the correct home.html file. Also the target is changed back to _self in the second link and opens the link in the current tab.
+					
+				</li>
+			<ol>
+		</ul>
+	</body>
+</html>

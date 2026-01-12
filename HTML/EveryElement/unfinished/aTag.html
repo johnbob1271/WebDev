@@ -1,0 +1,269 @@
+<!DOCTYPE>
+
+<html>
+	<head>
+	
+	</head>
+	
+	<body>
+		<h1>a element</h1>
+		<p>
+			The a element is used convert plaintext into a hyperlink where clicking on the text leads to a specific link.
+			The attributes of this element are:
+		</p>
+		<ul>
+			<h4>Attribute  /  Value  /  Description</h4>
+			<li>download : file name : Specifies a target file to be downloaded when the hyperlink is clicked</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>file path</i></b><br>
+						This hyperlink will download the current page.<br>
+						&lt;a href="" download&gt;Download This Website&lt;/a&gt; &nbsp; ===&gt; &nbsp;
+						<a href="" download>Download This Website</a>
+					</li>
+				</ol>
+				<br>
+			<li>href : URL : Specifies a target URL to send the user to</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>absolute URL</i></b><br>
+						This hyperlink will direct the user to the absolte URL https://www.google.com.<br>
+						&lt;a href="https://www.google.com"&gt;Google HomePage&lt;/a&gt; &nbsp; ===&gt; &nbsp;
+						<a href="https://www.google.com">Google HomePage</a>
+					</li>
+					<br>
+					<li>
+						<b>Value: <i>relative URL</i></b><br>
+						This hyperlink will direct the user to the relative URL which is a file or location within the current path of the website.<br>
+						&lt;a href="home.html"&gt;Home Page of This Site&lt;/a&gt; &nbsp; ===&gt; &nbsp;
+						<a href="home.html">Home Page of This Site</a>
+					</li>
+					<br>
+					<li>
+						<b>Value: <i>section URL</i></b><br>
+						Directs to an element with the specified id #section.<br>
+						&lt;a href="#section"&gt;Go to section&lt;/a&gt; &nbsp; ===&gt; &nbsp;
+						<a href="#section">Go to section</a>
+					</li>
+					<br>
+					<li>
+						<b>Value: <i>alternative protocol URL</i></b><br>
+						Uses other protocols such as: https://, ftp://, mailto:, file:, etc.<br>
+						Simply used another Google Homepage example for safety and current lack of knowledge on web protocols.<br>
+						&lt;a href="https://www.google.com"&gt;Google HomePage&lt;/a&gt; &nbsp; ===&gt; &nbsp;
+						<a href="https://www.google.com">Google HomePage</a>
+					</li>
+					<br>
+					<li>
+						<b>Value: <i>script</i></b><br>
+						Links to a script<br>
+						This example is a simple javascript line that creates an alert popup when the hyperlink is clicked.<br>
+						&lt;a href="javascript:alert('Hello');"&gt;Test Alert&lt;/a&gt; &nbsp; ===&gt; &nbsp;
+						<a href="javascript:alert('Hello')">Test Alert</a>
+					</li>
+				</ol>
+				<br>
+			<li>hreflang : language_code : Specifies the language of linked document</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>language_code</i></b><br>
+						This hyperlink will specify the language of the linked website as french. This is purely advisory and does not affect the linked document<br>
+						&lt;a href="https://www.w3schools.com/" hreflang="fr"&gt;W3Schools&lt;/a&gt; &nbsp; ===&gt; &nbsp;
+						<a href="https://www.w3schools.com/">W3Schools</a>
+					</li>
+				</ol>
+				<br>
+			<li>media : media_query : Specifies the media/device that the linked document is optimized for</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>media_query</i></b><br>
+						This hyperlink sends you to the current page with the following media query attribute. However, this attribute itself is purely advisory and has no effect on the page.<br>
+						&lt;a href="" media="print and (orientation: portrait)"&gt;Open media attribute page for print.&lt;/a&gt; &nbsp; ===&gt; &nbsp;
+						<a href="" media="print and (orientation: portrait)">Open media attribute page for print.</a> 
+					</li>
+				</ol>
+				<br>
+			
+			<li>ping : list_of_URLs : Specifies a space-separated list of URLs to which post requests with the body ping will be sent by the browser</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>list_of_URLs</i></b><br>
+						This hyperlink sends a short HTTP POST request to the relative URL /trackpings. Basically notifies /trackpings that the user followed the hyperlink.<br>
+						&lt;a href="" ping="/trackpings"&gt;Currently have no idea on how to handle POST requests.&lt;/a&gt; &nbsp; ===&gt; &nbsp;
+						<a href="" ping="/trackpings">Currently have no idea on how to handle POST requests.</a>
+					</li>
+				</ol>
+				<br>
+			
+			<li>referrerpolicy : no-referrer, no-referrer-when-downgrade, origin, origin-when-cross-origin, same-origin, strict-origin-when-cross-origin, unsafe-url : Specifies which referrer information
+				to send with the link</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>no-referrer</i></b><br>
+						This hyperlink sends no referrer information.<br>
+						&lt;a href="" referrerpolicy="no-referrer"&gt;No information&lt;/a&gt; &nbsp; ===&gt; &nbsp;
+						<a href="" referrerpolicy="no-referrer">No information</a>
+					</li>
+					<br>
+					<li>
+						<b>Value: <i>no-referrer-when-downgrade</i></b><br>
+						This hyperlink only does not send referrer information if the URL is on a less secure level relative to the current URL.<br>
+						For Example: HTTP to HTTP, HTTPS to HTTPS, and HTTP to HTTPS sends referrer information, while HTTPS to HTTP will not.<br>
+						&lt;a href="" referrerpolicy="no-referrer-when-downgrade"&gt;Sends information because hyperlink directs to URL of same level of security.&lt;/a&gt; &nbsp; ===&gt; &nbsp;
+						<a href="" referrerpolicy="no-referrer-when-downgrade">Sends information because hyperlink directs to URL of same level of security.</a>
+					</li>
+					<br>
+					<li>
+						<b>Value: <i>origin</i></b><br>
+						This hyperlink sends the origin information (scheme, host, port).<br>
+						&lt;a href="" referrerpolicy="origin"&gt;Origin Information&lt;/a&gt; &nbsp; ===&gt; &nbsp;
+						<a href="" referrerpolicy="origin">Origin Information</a>
+					</li>
+					<br>
+					<li>
+						<b>Value: <i>origin-when-cross-origin</i></b><br>
+						This hyperlink sends the origin of the document for cross-origin request. Sends the origin, path, and query string for same-origin request.<br>
+						&lt;a href="" referrerpolicy="origin-when-cross-origin"&gt;Sends referrer(origin, path, and query string) because hyperlink directs to URL of same origin.&lt;/a&gt; &nbsp; ===&gt; &nbsp;
+						<a href="" referrerpolicy="origin-when-cross-origin">Sends referrer(origin, path, and query string) because hyperlink directs to URL of same origin.</a>
+					</li>
+					<br>
+					<li>
+						<b>Value: <i>same-origin</i></b><br>
+						This hyperlink sends a referrer for same-origin request and nothing for cross-origin.<br>
+						&lt;a href="" referrerpolicy="same-origin"&gt;Sends origin information because hyperlink directs to URL of same origin.&lt;/a&gt; &nbsp; ===&gt; &nbsp;
+						<a href="" referrerpolicy="same-origin">Sends origin information because hyperlink directs to URL of same origin.</a>
+					</li>
+					<br>
+					<li>
+						<b>Value: <i>strict-origin-when-cross-origin</i></b><br>
+						This hyperlink only does not send origin information if the URL is on a less secure level relative to the current URL.<br>
+						For Example: HTTP to HTTP, HTTPS to HTTPS, and HTTP to HTTPS sends origin information, while HTTPS to HTTP will not.<br>
+						&lt;a href="" referrerpolicy="strict-origin-when-cross-origin"&gt;Sends information because hyperlink directs to URL of same level of security.&lt;/a&gt; &nbsp; ===&gt; &nbsp;
+						<a href="" referrerpolicy="strict-origin-when-cross-origin">Sends information because hyperlink directs to URL of same level of security.</a>
+					</li>
+					<br>
+					<li>
+						<b>Value: <i>unsafe-url</i></b><br>
+						This hyperlink sends referrer information (origin, path, and query string) regardless of security.<br>
+						&lt;a href="" referrerpolicy="unsafe-url"&gt;Sends referrer information always&lt;/a&gt; &nbsp; ===&gt; &nbsp;
+						<a href="" referrerpolicy="unsafe-url">Sends referrer information always</a>
+					</li>
+				</ol>
+				<br>
+				
+			<li>rel : alternate, author, bookmark, external, help, license, next, nofollow, noreferrer, noopener, prev, search, tag : Specifies the relationship between the current document and
+				the linked document. Mainly used for search engines to get more info about the link.</li>
+				<br>
+				<ol>
+					<li>
+						<b>Value: <i>author</i></b><br>
+						This hyperlink directs to a link of the author of the current page.<br>
+						&lt;a href="" rel="author"&gt;Author of current document&lt;/a&gt; &nbsp; ==&gt; &nbsp;
+						<a href="" rel="author">Author of current document</a>
+					</li>
+					<br>
+					<li>
+						<b>Value: <i>external</i></b><br>
+						This hyperlink directs to an external site W3Schools which is not part of the current page.	<br>
+						&lt;a href="https://www.w3schools.com/TAGS/att_a_rel.asp" rel="external"&gt;W3Schools External Site&lt;/a&gt; &nbsp; ==&gt; &nbsp;
+						<a href="https://www.w3schools.com/TAGS/att_a_rel.asp" rel="external">W3Schools External Site</a><br>
+						There are many more values for this attribute, however, they will not be displayed here as they have no effect on the page. The rest of the possible values are shown in the page
+						linked above. They are purely advisory, usually for search engines.
+					</li>
+				</ol>
+				<br>
+				
+			<li>target : _blank, _parent, _self, _top : Specifies where to open the linked document</li>
+				<br>
+				<ol>
+					<li>
+						This hyperlinks opens the URL in a new tab or window.<br>
+						&lt;a href="https://www.w3schools.com/TAGS/att_a_target.asp" target="_blank"&gt;New Tab&lt;/a&gt; &nbsp; ==&gt; &nbsp;
+						<a href="https://www.w3schools.com/TAGS/att_a_target.asp" target="_blank">New Tab</a>
+					</li>
+					<br>
+					<li>
+						This hyperlinks opens the URL in the same frame as it was clicked(this is the default value).<br>
+						&lt;a href="https://www.w3schools.com/TAGS/att_a_target.asp" target="_self"&gt;Same Frame&lt;/a&gt; &nbsp; ==&gt; &nbsp;
+						<a href="https://www.w3schools.com/TAGS/att_a_target.asp" target="_self">Same Frame</a>
+					</li>
+					<br>
+					<li>
+						This hyperlinks opens the URL in the parent frame.<br>
+						&lt;a href="https://www.w3schools.com/TAGS/att_a_target.asp" target="_parent"&gt;Parent Frame&lt;/a&gt; &nbsp; ==&gt; &nbsp;
+						<a href="https://www.w3schools.com/TAGS/att_a_target.asp" target="_parent">Parent Frame</a><br>
+						I do not currently have an understanding of how this would work differently than opening the link in the current frame.
+					</li>
+					<br>
+					<li>
+						This hyperlinks opens the URL in the full body of the window.<br>
+						&lt;a href="https://www.w3schools.com/TAGS/att_a_target.asp" target="_top"&gt;Full Window&lt;/a&gt; &nbsp; ==&gt; &nbsp;
+						<a href="https://www.w3schools.com/TAGS/att_a_target.asp" target="_top">Full Window</a><br>
+						Again, seems to do the same as _self.
+					</li>
+					<br>
+					<li>
+						The target attribute may also take in an arbitrary frame name and open the linked document in the named iframe.<br>
+						&lt;a href="https://www.w3schools.com/TAGS/att_a_target.asp" target="frame"&gt;Custom Frame&lt;/a&gt; &nbsp; ==&gt; &nbsp;
+						<a href="https://www.w3schools.com/TAGS/att_a_target.asp" target="frame">Custom Frame</a><br>
+						Do not currently have an understanding on how to create iframes.
+					</li>
+				</ol>
+				<br>
+			
+			<li>type : media_type : Specifies the media type of the linked document</li>
+				<br>
+				<ol>
+					<li>
+						This attribute is purely advisory. This example specifies the media type of the linked document as html.<br>
+						&lt;a href="" type="html"&gt;HTML media type&lt;/a&gt; &nbsp; ==&gt; &nbsp;
+						<a href="" type="html">HTML media type</a><br>
+						Again don't currently know how to handle advisory attributes.
+					</li>
+				</ol>
+				<br>
+				
+		</ul>
+		
+		<p>Summary: An absolute URL is a url that directs to a source using the full path, while a relative URL directs to a source using the current website or path. </p>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<p id="section">Whitespace, more specifically line breaks, were placed on this page for the purpose of the section id example. The id of this paragraph is "#section".</p>
+		
+		<a href="./home.html"><h1>HOME PAGE</h1></a>
+	
+	</body>
+
+</html>

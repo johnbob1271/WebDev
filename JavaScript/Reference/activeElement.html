@@ -1,0 +1,93 @@
+<!DOCTYPE>
+<html>
+	<head>
+	</head>
+	
+	<body>
+		<h1>activeElement Property</h1>
+		<p>The activeElement property returns the HTML element that has focus.</p>
+		<ul>
+			<h4>Description</h4>
+			<li>Returns the HTML element that has current focus.</li>
+			<br>
+			<ol>
+				<li>
+					<b>Input: <i>Number</i></b><br>
+					This will return the focused element when they are clicked.
+					<br><br>
+					<b>Code:</b>
+					<br>
+					<code>
+						document.getElementById("testing").addEventListener('click', getFocusedElement);<br>
+						function getFocusedElement(){<br>
+							&emsp;let element = document.activeElement.type;<br>
+							&emsp;document.getElementById("output1").innerHTML = "Current Focus: " + element;<br>
+						}<br>
+						function setFocusedElement(){<br>
+							&emsp;let elementId = document.activeElement.innerHTML;<br>
+							&emsp;let element = document.getElementById(elementId);<br>
+							&emsp;element.focus({focusVisible: true});<br>
+							&emsp;document.getElementById("output1").innerHTML = "Current Focus: " + element.id;<br>
+						}<br>
+						function setFocusNoScroll(){<br>
+							&emsp;let element = document.getElementById("searchbar");<br>
+							&emsp;element.focus({preventScroll: true});<br>
+							&emsp;document.getElementById("output1").innerHTML = "Current Focus: " + element.id;<br>
+						}
+					</code>
+					<br><br>
+					<b>Render:</b>
+					<div id="output1">Current Focus: </div>
+					<div id="testing">
+						<input id="textbox" type="text">
+						<input id="radiobutton" type="radio">
+						<input id="checkbox" type="checkbox">
+					</div>
+					<br><br>
+					<div id="focusButtons">
+						<button onclick="setFocusedElement()">textbox</button>
+						<button onclick="setFocusedElement()">radiobutton</button>
+						<button onclick="setFocusedElement()">checkbox</button>
+						<button onclick="setFocusedElement()">searchbar</button>
+						<button onclick="setFocusNoScroll()">searchbar no scroll</button>
+					</div>
+					<br><br><br><br>
+					<br><br><br><br>
+					<br><br><br><br>
+					<br><br><br><br>
+					<br><br><br><br>
+					<br><br><br><br>
+					<br><br><br><br>
+					<br><br><br><br>
+					<br><br><br><br>
+					<br><br><br><br>
+					<br><br><br><br>
+					<br><br><br><br>
+					<br><br><br><br>
+					Search Bar:
+					<input id="searchbar" type="search">
+				</li>
+		</ul>
+		
+		<a href="home.html"><h1>HOME</h1></a>
+	</body>
+	
+	<script>
+		document.getElementById("testing").addEventListener('click', getFocusedElement);
+		function getFocusedElement(){
+			let element = document.activeElement.type;
+			document.getElementById("output1").innerHTML = "Current Focus: " + element;
+		}
+		function setFocusedElement(){
+			let elementId = document.activeElement.innerHTML;
+			let element = document.getElementById(elementId);
+			element.focus({focusVisible: true});
+			document.getElementById("output1").innerHTML = "Current Focus: " + element.id;
+		}
+		function setFocusNoScroll(){
+			let element = document.getElementById("searchbar");
+			element.focus({preventScroll: true});
+			document.getElementById("output1").innerHTML = "Current Focus: " + element.id;
+		}
+	</script>
+</html>

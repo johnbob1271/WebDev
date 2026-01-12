@@ -1,0 +1,40 @@
+#exampleList {
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+	
+}
+
+.exampleItem {
+	background-color: rgb(220, 220, 220);
+	margin: 10px;
+	padding: 10px;
+	width: max;
+	display: flex;
+	flex-direction: column;
+}
+
+.exampleItem > * {
+	align-self: flex-start;
+	margin: 5px 0px 5px 0px;
+}
+
+.exampleHeading {
+	margin: 0px 0px 10px 0px;
+}
+
+input[type=checkbox] {
+  accent-color: red;
+}
+
+input[type=radio] {
+  accent-color: blue;
+}
+
+input[type=range] {
+  accent-color: green;
+}
+
+progress {
+	accent-color: yellow;
+}

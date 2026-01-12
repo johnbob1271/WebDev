@@ -1,0 +1,71 @@
+<!DOCTYPE>
+<html>
+	<head>
+	</head>
+	
+	<body>
+		<h1>accesskey Property</h1>
+		<p>
+			The accesskey property can be used to set or return the accesskey attribute of an element. The accesskey property specifies a shortcut key to activate or focus an element.
+			<ul>
+				The access keys are used differently depending on the browser.
+				<li>Edge, IE, Chrome, Safari, Opera 15+: [ALT] + accesskey</li>
+				<li>Opera prior version 15: [SHIFT] [ESC] + accesskey</li>
+				<li>Firefox: [ALT] [SHIFT] + accesskey</li>
+			</ul>
+		</p>
+		<ul>
+			<h4>Description</h4>
+			<li>Set the accesskey value or get the accesskey value.</li>
+			<br>
+			<ol>
+				<li>
+					This example sets accesskey value of a button element and an anchor element. It also demonstrates how to get the value.
+					<br><br>
+					<b>Code:</b>
+					<br>
+					&lt;button id="alertButton" onclick="alert(1)"&gt;Test&lt;/button&gt;&lt;br&gt;<br>
+					&lt;a id="link" href="https://www.w3schools.com/html/" accesskey="h"&gt;HTML&lt;/a&gt;<br>
+					&lt;script&gt;<br>
+						&emsp;document.getElementById("alertButton").accessKey = "a";<br>
+						&emsp;document.getElementById("link").accessKey = "s";<br>
+					&lt;/script&gt;
+					<br><br>
+					<b>Render:</b>
+					<br>
+					<button id="alertButton" onclick="alert(1)">Test</button><br>
+					<a id="link" href="https://www.w3schools.com/html/" accesskey="h">HTML</a>
+					<script>
+						document.getElementById("alertButton").accessKey = "a";
+						document.getElementById("link").accessKey = "s";
+					</script>
+					
+				</li>
+				<br>
+				<li>
+					This example returns the accesskey value of an element.
+					<br><br>
+					<b>Code:</b>
+					<br>
+					&lt;button id="test" onclick="alert(1)" accesskey="w"&gt;Test&lt;/button&gt;<br>
+					&lt;div id="value"&gt;&lt;/div&gt;<br>
+					&lt;script&gt;<br>
+						&emsp;const a = document.getElementById("test").accessKey;<br>
+						&emsp;document.getElementById("value").innerHTML = "accesskey: " + a;<br>
+					&lt;/script&gt;
+					<br><br>
+					<b>Render:</b>
+					<br>
+					<button id="test" onclick="alert(1)" accesskey="w">Test</button><br>
+					<div id="value"></div>
+					<script>
+						const a = document.getElementById("test").accessKey;
+						document.getElementById("value").innerHTML = "accesskey: " + a;
+					</script>
+				</li>
+			</ol>
+		</ul>
+		
+		<a href="home.html"><h1>HOME</h1></a>
+	</body>
+</html>

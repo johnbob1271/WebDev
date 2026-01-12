@@ -1,0 +1,87 @@
+<!DOCTYPE>
+<html>
+	<head>
+	</head>
+	
+	<body>
+		<h1>button Tag</h1>
+		<p>This creates a button</p>
+		<b>Attribute : Value : Description</b>
+		<ul>
+			<li><b>autofocus</b> : boolean : Specifies that a button should automatically get focus when the page loads</li>
+			<br>
+			<ol>
+				
+				<li>
+					<b>Value : <i>true</i></b>
+					<br>
+					This autofocuses the button when the page loads.
+					<br><br>
+					<b>Code:</b>
+					<br>
+					<code>
+						&lt;button autofocus&gt;Focus This&lt;/button&gt;
+					</code>
+					<br><br>
+					<b>Render:</b>
+					<br>
+					<button autofocus>Focus This</button>
+					<br>
+					The autofocus is visually seen by the blue border around the button.
+				</li>
+			</ol>
+			<br>
+			<li><b>disabled</b> : boolean : Specifies that the button should be disabled.</li>
+			<br>
+			<ol>
+				
+				<li>
+					<b>Value : <i>true</i></b>
+					<br>
+					This disables the button.
+					<br><br>
+					<b>Code:</b>
+					<br>
+					<code>
+						&lt;button disabled&gt;Disabled Button&lt;/button&gt;
+					</code>
+					<br><br>
+					<b>Render:</b>
+					<br>
+					<button disabled>Disabled Button</button>
+				</li>
+			</ol>
+			<br>
+			<li><b>form</b> : boolean : Specifies which form the button belongs to.</li>
+			<br>
+			<ol>
+				
+				<li>
+					<b>Value : <i>true</i></b>
+					<br>
+					This disables the button.
+					<br><br>
+					<b>Code:</b>
+					<br>
+					<code>
+						&lt;form id="form1"&gt;<br>
+							&emsp;&lt;label for="fname">First Name:&lt;/label&gt;<br>
+							&emsp;&lt;input type="text" id="fname" name="fname"&gt;&lt;/input&gt;<br>
+						&lt;/form&gt;<br>
+						&lt;button type="submit" form="form1" value="Submit"&gt;Submit Form1&lt;/button&gt;
+					</code>
+					<br><br>
+					<b>Render:</b>
+					<br>
+					<form id="form1">
+						<label for="fname">First Name:</label>
+						<input type="text" id="fname" name="fname"></input>
+					</form>
+					<button type="submit" form="form1" value="Submit">Submit Form1</button>
+					<br>
+					Submissions will show in the url of the page.
+				</li>
+			</ol>
+		</ul>
+	</body>
+</html>

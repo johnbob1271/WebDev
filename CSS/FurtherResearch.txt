@@ -1,0 +1,2 @@
+Figure out how to add interactive window that allows the user to see the html, css, and javascript code in separate tabs and allows the user
+to render code changes in realtime.

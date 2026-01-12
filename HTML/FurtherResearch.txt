@@ -1,0 +1,24 @@
+Make javascript functions to output HTML to make it easier to make large web pages.
+<!DOCTYPE> - Make custom doctype and browser
+<a>
+	href:
+		- Learn about web protocols that can be used for href URL
+	media, hreflang:
+		- How to handle media and hreflang, or just advisory attributes in general
+	ping:
+		- Ping attribute, handle post requests
+	referrerpolicy:
+		- referrer information, origin, cross-origin, same-origin
+	rel:
+		- how to use or handle rel information, create custom search-engine
+	target:
+		- how to open _blank in new window instead of new tab
+		- how to open url in parent frame or top frame
+		- how to create iframes and open URL in arbitrary iframe
+	media_type:
+		- how to handle advisory attribute information
+	global and event attributes
+	
+<area>
+	shape:
+		- can an area be mapped to something other than an image?

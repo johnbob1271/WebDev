@@ -1,0 +1,4 @@
+acos
+	- Create a visual for acos
+acosh
+	- Create a visual

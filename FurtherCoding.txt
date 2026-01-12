@@ -1,0 +1,14 @@
+Make javascript functions to output HTML to make it easier to make large web pages.
+Make a program which takes in html code and outputs it in UTF-8 encoding (therefore I can more easily input code into an html doc).
+Create a program that contains the entire reference of a programming language (or the ability to randomly choose a number of functions/elements
+	or to choose specific ones) and requires you to create a certain number of programs, similar to going through levels, where
+	each one focuses on one function, but it requires the use of all previous functions/elements for at least a number of times.
+	(Simply a programming game that helps to learn or sharpen skills in that language by using all functions a good number of times.
+	Maybe also add a mode that instead of functions, it goes through programming concepts and requires you to create a program that
+	implements the current concept and all the previous ones too. Can also make it harder by requiring different uses of the functions
+	and different implementations of the concepts so that each program for each level is original.)
+
+Figure out how to add interactive window that allows the user to see the html, css, and javascript code in separate tabs and allows the user
+to render code changes in realtime.
+
+Create an interactive visual of the DOM that changes in real time.
