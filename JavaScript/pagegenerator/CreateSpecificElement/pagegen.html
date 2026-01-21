@@ -1,0 +1,26 @@
+<!DOCTYPE>
+<html>
+	<head>
+		<link rel="stylesheet" href="styles.css">
+	</head>
+	
+	<body>
+		<h1>Element Generator</h1>
+		<form id="form1">
+			<select name="elementSelect" id="elementSelect">
+				<option value="nullSelect">Select Element</option>
+				<option value="h1Select">h1</option>
+				<option value="pSelect">p</option>
+				<option value="pSelect">ol</option>
+				<option value="pSelect">li</option>
+			</select>
+			<br>
+			<label for="elementContent">Element Content:</label>
+			<textarea id="elementContent" placeholder="Enter the element content here..." name="elementContent"></textarea>
+		</form>
+		<button onclick="generate()">Generate Element</button>
+		<p id="output"></p>
+		
+		<script src="scripts.js"></script>
+	</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE>
+<html>
+	<head>
+		<link rel="stylesheet" href="styles.css">
+	</head>
+	
+	<body>
+		<h1>Element Generator</h1>
+		<form id="form1">
+			<select name="elementSelect" id="elementSelect">
+				<option value="nullSelect">Select Element</option>
+				<option value="h1Select">h1</option>
+				<option value="pSelect">p</option>
+				<option value="pSelect">ol</option>
+				<option value="pSelect">li</option>
+			</select>
+			<br>
+			<label for="titleContent">Page Title:</label>
+			<textarea id="titleContent" placeholder="Enter the page title here..." name="titleContent"></textarea>
+			<br>
+			<label for="descriptionContent">Page Description:</label>
+			<textarea id="descriptionContent" placeholder="Enter the page description here..." name="descriptionContent"></textarea>
+			<br>
+			<label for="codeInput">Page Description:</label>
+			<textarea id="codeInput" placeholder="Enter the code here..." name="codeInput"></textarea>
+			<br>
+			<label for="numberOfAttributes">Number of attributes:</label>
+			<p id="attributes">0</p>
+			<input id="numberOfAttributes" type="range" name="numberOfAttributes" min="0" max="20">
+			
+		</form>
+		
+		<button onclick="generateAll()">Generate Page</button>
+		<button onclick="cleanup()">Cleanup Page</button>
+		<p id="output"></p>
+		<script src="attributeClasses.js"></script>
+		<script src="scripts.js"></script>
+	</body>
+</html>
